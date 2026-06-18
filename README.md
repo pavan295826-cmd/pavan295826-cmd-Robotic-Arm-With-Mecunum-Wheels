@@ -47,6 +47,6 @@ This project demonstrates the integration of robotic arm manipulation and autono
 
 **Shaik Bushra Faizi**
 
-- GitHub: https://github.com/bushrafaizi1162529-pixel/robotic-arm
+- GitHub: https://github.com/pavan295826-cmd/pavan295826-cmd-Robotic-Arm-With-Mecunum-Wheels
 
 ⭐ Star this repository if you found it useful!
